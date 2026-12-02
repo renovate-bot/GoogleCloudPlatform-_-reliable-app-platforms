@@ -25,7 +25,7 @@ options:
 tags:
   - onboard-app
 steps:
-  - name: "hashicorp/terraform:1.14.7"
+  - name: "hashicorp/terraform:1.17.3"
     id: "create-infra"
     entrypoint: "sh"
     dir: "modules/onboard-app/"
